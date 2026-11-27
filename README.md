@@ -45,4 +45,4 @@ If you would also like to replace the pixelated background with a simple blue co
 * Only you will see the custom playmat, your opponent will continue to see the default image.
 * If the playmat has a red tint, it is due to TTS's ambient lighting. At the top of TTS go to `Options -> Lighting` then choose `Gradient`.
 * Future Sorcery TTS Mod updates may break this. The filename will be updated here if that happens.
-* Check out the [Four Cores](https://fourcores.xyz/install) app for all your Sorcery needs!
+* Check out the [Four Cores](https://fourcores.gg/install) app for all your Sorcery needs!
