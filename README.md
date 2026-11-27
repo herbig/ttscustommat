@@ -1,3 +1,6 @@
+## Update 11/27/26
+This method will still work for creating a custom mat for TTS, however the most popular way to play Sorcery digitally is now [Play Sorcery Online](https://playsorceryonline.com/). Check that out instead!
+
 ## Updated 1/10/26 for Gothic!
 If these files do not work please ping `@herbig` in Discord to fix!
 
